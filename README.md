@@ -49,6 +49,7 @@
 | [0238-product-of-array-except-self](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0621-task-scheduler) |
 ## Two Pointers
 |  |
@@ -66,6 +67,7 @@
 | [0133-clone-graph](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0621-task-scheduler) |
 ## Dynamic Programming
 |  |
@@ -85,6 +87,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Breadth-First Search
 |  |
 | ------- |
