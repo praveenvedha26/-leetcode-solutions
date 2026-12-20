@@ -69,6 +69,7 @@
 | [0133-clone-graph](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0424-longest-repeating-character-replacement](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0621-task-scheduler) |
 ## Dynamic Programming
@@ -162,6 +163,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0424-longest-repeating-character-replacement](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -174,4 +176,5 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/praveenvedha26/-leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
